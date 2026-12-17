@@ -17,7 +17,8 @@ Pensado para practicar técnicas ofensivas sobre AD en un entorno de laboratorio
 | 6 | DCSync | Permisos de replicación de directorio delegados a una cuenta no privilegiada |
 | 7 | SMB Relay | Firma SMB desactivada en cliente y servidor |
 | 8 | Abuse DnsAdmins | Usuario añadido al grupo `DnsAdmins` |
-| 9 | Todos los anteriores | Aplica los 8 escenarios de una vez |
+| 9 | Malicious SCF file | Share con `.scf` envenenado + tarea programada que simula a la víctima abriéndolo cada pocos minutos |
+| 10 | Todos los anteriores | Aplica los 9 escenarios de una vez |
  
 Además:
  
@@ -48,7 +49,8 @@ El script mostrará un menú. Puedes elegir una opción, varias separadas por co
 6. DCSync (permisos de replicacion delegados)
 7. SMB Relay (firma SMB desactivada)
 8. Abuse DnsAdmins
-9. Todos los anteriores
+9. Malicious SCF file (con victima automatizada)
+10. Todos los anteriores
  
 D. Desactivar Defender / Firewall
 L. LIMPIAR TODO (deshacer escenarios + borrar objetos)
