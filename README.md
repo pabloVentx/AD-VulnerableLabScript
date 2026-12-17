@@ -3,7 +3,8 @@
 Script en PowerShell para configurar un laboratorio de **Active Directory vulnerable** de forma modular y controlada. Permite elegir qué fallos de seguridad aplicar desde un menú interactivo, registra cada cambio realizado y ofrece una opción de limpieza para revertir todo el laboratorio a su estado original sin tener que reconstruir la máquina.
  
 Pensado para practicar técnicas ofensivas sobre AD en un entorno de laboratorio propio y aislado.
- 
+
+ >A 
 
  ## Escenarios disponibles
  
