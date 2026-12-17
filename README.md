@@ -4,15 +4,8 @@ Script en PowerShell para configurar un laboratorio de **Active Directory vulner
  
 Pensado para practicar técnicas ofensivas sobre AD en un entorno de laboratorio propio y aislado.
  
-## ⚠️ Aviso
- 
-Este script introduce **deliberadamente** configuraciones inseguras en Active Directory (contraseñas débiles, SPNs expuestos, permisos excesivos, etc.).
- 
-- Úsalo **solo** en entornos de laboratorio aislados (red interna/host-only de VirtualBox o similar), nunca en una red de producción ni conectado a internet.
-- El autor no se hace responsable del uso indebido de esta herramienta.
-- Es un proyecto con fines educativos, orientado a practicar pentesting en Active Directory.
- 
-## Escenarios disponibles
+
+ ## Escenarios disponibles
  
 | # | Escenario | Qué configura |
 |---|---|---|
@@ -77,6 +70,14 @@ Todos los usuarios creados por el script llevan el prefijo `LAB_` y se ubican en
  
 - `lab.log` — registro cronológico de todas las acciones realizadas.
 - `lab-state.json` — estado actual del laboratorio, usado por la opción de limpieza.
+
+## ⚠️ Aviso
+ 
+Este script introduce **deliberadamente** configuraciones inseguras en Active Directory (contraseñas débiles, SPNs expuestos, permisos excesivos, etc.).
+ 
+- Úsalo **solo** en entornos de laboratorio aislados (red interna/host-only de VirtualBox o similar), nunca en una red de producción ni conectado a internet.
+- El autor no se hace responsable del uso indebido de esta herramienta.
+- Es un proyecto con fines educativos, orientado a practicar pentesting en Active Directory.
  
 ## Licencia
  
