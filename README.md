@@ -1,5 +1,4 @@
 # AD-VulnerableLabScript
-# AD-VulnerableLabScript
  
 Script en PowerShell para configurar un laboratorio de **Active Directory vulnerable** de forma modular y controlada. Permite elegir qué fallos de seguridad aplicar desde un menú interactivo, registra cada cambio realizado y ofrece una opción de limpieza para revertir todo el laboratorio a su estado original sin tener que reconstruir la máquina.
  
@@ -41,7 +40,7 @@ Además:
 ## Uso
  
 ```powershell
-.\Lab-Vulnerable.ps1
+.\AD-VulnerableLabScript.ps1
 ```
  
 El script mostrará un menú. Puedes elegir una opción, varias separadas por comas (por ejemplo `1,4,7`), o `9` para aplicarlas todas.
