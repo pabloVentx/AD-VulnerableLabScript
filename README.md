@@ -1,2 +1,2 @@
 # AD-VulnerableLabScript
-Script definido en Powershell para practicar diferentes vulnerabilidades y fallos en un entorno de Active Directory de forma totalmente automatizada.
+Lab-Vulnerable — Script en PowerShell para configurar un laboratorio de Active Directory con vulnerabilidades seleccionables (Null/Guest Session, leak de contraseñas, ASREPRoast, Kerberoasting, DCSync, SMB Relay, abuso de DnsAdmins...) para practicar pentesting en AD. Incluye registro de estado y limpieza automática para revertir todos los cambios.
