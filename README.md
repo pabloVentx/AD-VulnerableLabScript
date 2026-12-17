@@ -4,7 +4,7 @@ Script en PowerShell para configurar un laboratorio de **Active Directory vulner
  
 Pensado para practicar técnicas ofensivas sobre AD en un entorno de laboratorio propio y aislado.
 
- >A 
+ >A medida de probar un nuevo ataque, se añade al script. (Script evolutivo)
 
  ## Escenarios disponibles
  
